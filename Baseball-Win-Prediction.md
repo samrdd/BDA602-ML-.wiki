@@ -11,3 +11,7 @@ Some possible applications of this type of project could include helping fans ma
 * Feature Engineering
 * Model Building and Evaluation
 * Conclusion
+
+## Data
+
+The data set for this project was created from the baseball database by using some base ball statistics. This database as many tables such as > game, > box_score, > team_batting_counts, > team_pitching_counts, > pitcher_counts 
