@@ -27,8 +27,11 @@ In summary **`120 features`** were created in this project which includes team b
 * This is the ration of home runs scored to Atbat
 
                                     `HRR = Home Runs/ Atbat`
-#### [Total Average](https://www.baseball-reference.com/bullpen/Total_Average)
+
+#### [Total Average](https://en.wikipedia.org/wiki/Total_average)
 * The is in calculating bases and outs while considering [hits](https://www.baseball-reference.com/bullpen/Hits), [walks](https://www.baseball-reference.com/bullpen/Walks), [HBP](https://www.baseball-reference.com/bullpen/HBP), [CS](https://www.baseball-reference.com/bullpen/CS), [SB](https://www.baseball-reference.com/bullpen/SB) and [GIDP](https://www.baseball-reference.com/bullpen/GIDP).
+
+              ![TA](https://user-images.githubusercontent.com/112463843/208279971-0989f63f-36ef-48bf-bb70-628b505f79f1.png)
 
 
 
