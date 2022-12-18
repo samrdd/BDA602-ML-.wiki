@@ -1,4 +1,3 @@
-![Baseball](https://drive.google.com/file/d/1F0MpQIHsgkvpACyLQf0F0AHjvNZHDoFr/view?usp=share_link)
 
 ## Goal
 
