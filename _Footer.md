@@ -1,1 +1,1 @@
-Baseball Win Prediction - Naveen Reddy Sama
+Baseball Win Prediction
