@@ -83,6 +83,24 @@ These features are calculated using the `team_batting_counts` table by using the
 Starting pitcher is the person who starts the game. He is one of the main part of the base ball game. So the starting pitcher stats may play an important role in deciding the game winning. Apart from the features created for team pitcher features, some of the are created extra for starting pitchers.
 
 * #### Innings Finished
+> * This feature is created from rolling history of the pitcher, it is the sum of the pitchers innings finished in the last 50 or 100 day held games.
+> * It is created on the basis that, as the starting pitcher is more important to the game, if he finished more games than he may be adding value to the model.
+
+* #### Days got Rest
+> * This feature is created how the number of rest days impacted the game, weather a pitcher may perform well or bad after getting so many day rest but both will be an added advantage to the model.
+
+## Team Features
+
+* #### Pythagorean expectation [(wiki)](https://en.wikipedia.org/wiki/Pythagorean_expectation)
+> Pythagorean expectation is a [sports analytics](https://en.wikipedia.org/wiki/Sports_analytics) formula devised by [Bill James](https://en.wikipedia.org/wiki/Bill_James) to estimate the percentage of games a [baseball](https://en.wikipedia.org/wiki/Baseball) team "should" have won based on the number of [runs](https://en.wikipedia.org/wiki/Run_(baseball)) they scored and allowed. Comparing a team's actual and Pythagorean winning percentage can be used to make predictions and evaluate which teams are over-performing and under-performing. The name comes from the formula's resemblance to the [Pythagorean theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem).[[1]](https://en.wikipedia.org/wiki/Pythagorean_expectation#cite_note-1)
+>![image](https://user-images.githubusercontent.com/112463843/208282829-c2993e9d-8e07-4034-9b40-2dd16468db48.png)
+
+* #### HCP
+> Hits per runs scored is created by dividing hits by runs scored
+> `HCP = Hit/ Runs Scored`
+
+## Other Features
+Some other features are created after completing feature engineering by observing the patterns in the Brute Force combinations.
 
 
 
