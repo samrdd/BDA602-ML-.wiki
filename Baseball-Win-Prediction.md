@@ -12,6 +12,11 @@ Some possible applications of this type of project could include helping fans ma
 * Model Building and Evaluation
 * Conclusion
 
+## Tools and Libraries Used
+* [Python](https://www.python.org/downloads/) 
+* [MariaDB](https://mariadb.com/kb/en/getting-installing-and-upgrading-mariadb/)
+* [Docker](https://www.docker.com/)
+
 ## Data
 
-The data set for this project was created from the baseball database by using some base ball statistics. This database as many tables such as > game, > box_score, > team_batting_counts, > team_pitching_counts, > pitcher_counts 
+The data set for this project was created from the baseball database by using some base ball statistics. This database as many tables such as **_game, box_score, team_batting_counts, team_pitching_counts, pitcher_counts etc._** which contains the data of the baseball players and team counts in all tables. This database contains information from baseball games played between 2008 and 2012.
