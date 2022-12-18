@@ -1,3 +1,5 @@
+![Baseball](https://drive.google.com/file/d/1F0MpQIHsgkvpACyLQf0F0AHjvNZHDoFr/view?usp=share_link)
+
 ## Goal
 
 * The goal of this project is to develop a model that can predict the chance of Home Team win of baseball games based on various inputs and features. This could be done by analyzing various factors that are thought to influence the outcome of a game, such as the strength of the teams, the pitching abilities of the starting pitchers and the hitting abilities of the players.
