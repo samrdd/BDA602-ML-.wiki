@@ -4,3 +4,10 @@ The goal of this project is to develop a model that can predict the chance of Ho
 
 Some possible applications of this type of project could include helping fans make more informed decisions about which games to watch or attend, providing insight to teams and players on strategies and tactics that may be effective, or assisting sports analysts and broadcasters in making more accurate predictions on air.
 
+## Project Work Flow
+
+* Data Preparation
+* Data Preprocessing
+* Feature Engineering
+* Model Building and Evaluation
+* Conclusion
