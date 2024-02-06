@@ -1,7 +1,7 @@
 ![baseball-1122824_1280](https://user-images.githubusercontent.com/112463843/208279816-cb9f205a-a603-4e84-9493-c7c2b0426094.jpg)
 # **Baseball Win Prediction**
 
-## Code
+## [Code](https://github.com/samrdd/BDA602-ML-/tree/master/finalproject)
 ## Goal
 
 * The goal of this project is to develop a model that can predict the chance of Home Team win of baseball games based on various inputs and features. This could be done by analyzing various factors that are thought to influence the outcome of a game, such as the strength of the teams, the pitching abilities of the starting pitchers and the hitting abilities of the players.
